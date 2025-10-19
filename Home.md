@@ -6,11 +6,16 @@
 In this section, the TAs or researchers will be trained to become familiar with the hardware devices,
 including cable connections, hardware interfaces, power connections, etc. Some previous issues with the
 hardware device will also be discussed, and solutions will be provided as a reference.
-### 1. PDS (Power Distribution System) 10 mins
+### 1. Power Distribution System(PDS)
     The PDS includes three parts:
       1. the power switch for the computer and sensors,
       2. the power distribution box with fuses and relays,
       3. the touchscreen control panel. 
+<p align="center">
+  <img src="/images/pds1.png" alt="Image 1" width="120"/>
+  <img src="/images/pds2.png" alt="Image 2" width="120"/>
+  <img src="/images/pds3.png" alt="Image 3" width="120"/>
+</p>
 
 2. PACMod (Platform Actuation and Control Module) 30 mins
     * Operation tests
