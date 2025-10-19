@@ -142,33 +142,64 @@ The front stereo camera and corner cameras are used for vision perception.
 **Interface:** USB2.0 cable
 
 The ProPak 6 is a GNSS device integrated with an IMU to provide both GNSS and INS information on ROS. To enable the GNSS RTK functionality, the device uses the USB over Ethernet interface for accessing Internet services, such as SmartNet. 
-### Operation tests
 
-GPS: L1C/A, L1PY, L2C, L2P, L5  
-GLONASS: L1CA, L2CA  
-BeiDou: B1I, B2I, B3I  
-Galileo: E1, E5a, E5b, E5 AltBoc  
-SBAS: EGNOS, WAAS, GAGAN, MSAS, SDCM  
-QZSS: L1C/A, L2C, L5  
-Standalone – horizontal 1.2m  
-SBAS: horizontal 0.6m, vertical 0.8m  
+<p align="center">
+  <img src="images/gnss.png" width="60%" />
+</p>
+
+**GPS:** L1C/A, L1PY, L2C, L2P, L5  
+**GLONASS:** L1CA, L2CA  
+**BeiDou:** B1I, B2I, B3I  
+**Galileo:** E1, E5a, E5b, E5 AltBoc  
+**SBAS:** EGNOS, WAAS, GAGAN, MSAS, SDCM  
+**QZSS:** L1C/A, L2C, L5  
+**Standalone:** horizontal 1.2m  
+**SBAS:** horizontal 0.6m, vertical 0.8m  
+
+### Operation tests
+1. Find where the GNSS device is on the vehicle.
+2. Find where the IMU marker is on the vehicle.
 
 9. Smartmicro 152 Radar 10 mins
-    * Operation tests
-10. Overview of Connections of Vehicle Computer 10 mins
-11. Operation Steps of using Polaris GEM e4 10 mins
-12. FAQ 10 mins
+Interface: Automotive Ethernet cable 
 
-Software Setup Training (~3.5 hours)
-In this section, the TAs and researchers will be trained in configuring the software drivers of the above
-devices, including ROS2 Humble driver installations and tests with hardware devices launched through
-ROS2 drivers. During the training, potential issues regarding device launch will be discussed, and solutions
-will be provided as a reference.
-(1) ROS2 Setup of PACMod and Joystick Controller (Logitech F310) 30 mins
-● PACMod-Joystick demo
-● FAQs of launching PACMod-Joystick demo
-● Quizzes
-(2) ROS2 Setup Ouster O1-128 LiDAR 30 mins
-● Network connection setup
-● Top LiDAR point cloud visualization
-● Quizzes
+The Smartmicro 152 Radar is a 4D radar used for object detection and tracking. The Radar sensor detects the relative speed of the object with respect to the vehicle.
+
+<p align="center">
+  <img src="images/radar.png" width="45%" />
+</p>
+
+**Detection Range Min/Max:** 0.33/66 m  
+**Range Separation:** ≤ 0.66 m  
+**Range Accuracy:** ≤ 0.16 m  
+**Speed Min/Max:** -400/+200 km/h  
+**Speed Separation:** < 0.26 m/s  
+**Speed Accuracy:** < 0.07 m/s  
+**Field of View Azimuth:** -50°/+50°  
+**Field of View Elevation:** -10°/+10°  
+**Angle Accuracy Azimuth:** ≤ 0.5°  
+**Angle Accuracy Elevation:** ≤ 0.5°  
+**Speed:** Automotive Ethernet @ 100 Mbps  
+
+### Operation tests
+1. Find where the Radar sensor is on the vehicle.
+2. Find where the automotive Ethernet converter is on the vehicle.
+
+# Overview of Connections of Vehicle Computer 10 mins
+
+The connection setups of devices or sensors are shown below. 
+
+<p align="center">
+  <img src="images/connections1.png" width="95%" />
+  <img src="images/connections2.png" width="95%" />
+</p>
+
+**Top LiDAR sensor:** Ethernet cable  
+**Front LiDAR sensor:** Ethernet cable  
+**Front Radar sensor**: Ethernet cable  
+**Corner cameras:** Ethernet cable  
+**Front camera:** USB3.1 cable  
+**USB-to-CAN converter (PACMod):** USB2.0  
+**GNSS/INS:** USB2.0  
+
+
