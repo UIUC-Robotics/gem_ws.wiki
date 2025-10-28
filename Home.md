@@ -1,5 +1,5 @@
 # Content
-1. [Getting Started](https://github.com/UIUC-Robotics/gem_ws/wiki/Getting-Started)
+1. [Getting Started](https://github.com/UIUC-Robotics/gem_ws/wiki#getting-started)
 2. [Hardware Setup](https://github.com/UIUC-Robotics/gem_ws/wiki/Hardware-Setup)
 3. [Software Setup](https://github.com/UIUC-Robotics/gem_ws/wiki/Software-Setup)
 4. [FAQs & Troubleshooting](https://github.com/UIUC-Robotics/gem_ws/wiki/FAQs-&-Troubleshooting)
