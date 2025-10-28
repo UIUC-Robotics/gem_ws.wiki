@@ -48,14 +48,12 @@ sensor to an Ethernet port of a computer, configure that Ethernet port as below.
 
 To launch the top LiDAR sensor, add the following to your launch file or simply use `sensor_init.launch.py`.
 ```
-<include file="$(find ouster_ros)/launch/driver.launch" />
+source install/setup.bash
+ros2 launch basic_launch ouster_driver.launch.py
+# or
+ros2 launch ouster_ros driver_launch.py
 ```
 
-```
-$ cd your_ws && colcon build --symlink-install
-$ source install/setup.bash
-$ ros2 launch basic_launch sensor_init.launch.py
-```
 > [!WARNING]
 > The Ouster lidar takes 10-15s to boot up. Currently `sensor_init.launch.py` will launch other sensor nodes only after the lidar is fully up and running.
 
@@ -70,10 +68,6 @@ The Livox HAP LiDAR ROS driver is provided with source code in `/src/hardware_dr
 Power on the Front LiDAR sensor first on the PDS control panel. Connect the Ethernet cable of the LiDAR
 sensor to a network switch. Another Ethernet cable is used for the connection between the network switch
 and computer. The IP address of the front LiDAR is 192.168.1.100.
-
-<p align="center">
-  <img src="images/livox_setup.png" width="80%" />
-</p>
 
 ### Front LiDAR point cloud visualization
 
@@ -91,6 +85,12 @@ front left camera. FR camera stands for front right camera. RR camera stands for
 camera stands for rear left camera.
 
 ### Corner camera image visualization
+
+To launch corner cameras
+```
+ros2 launch basic_launch corner_cameras.launch.py
+```
+or 
 
 After running `sensor_init.launch.py`.
 ```
@@ -111,7 +111,7 @@ The front camera is connected to the computer through a USB 3.1 cable.
 
 To launch the front camera sensor, [see](https://github.com/luxonis/depthai-ros/tree/jazzy/depthai_ros_driver/launch)
 ```
-ros2 launch depthai_ros_driver rgbd_pcl.launch.py" />
+ros2 launch depthai_ros_driver rgbd_pcl.launch.py
 ```
 
 ## 6. ROS Setup of Septentrio AsteRx SBi3 Pro+ (GNSS & INS)
