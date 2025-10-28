@@ -35,15 +35,6 @@ The installed PACMod ROS drivers
 
 The Ouster O1-128 LiDAR ROS driver is provided with source code in `/src/hardware_drivers`
 
-### Network connection setup
-
-Power on the Top LiDAR sensor first on the PDS control panel. Connect the Ethernet cable of the LiDAR
-sensor to an Ethernet port of a computer, configure that Ethernet port as below. Do not make changes.
-
-<p align="center">
-  <img src="images/ouster_setup.png" width="80%" />
-</p>
-
 ### Top LiDAR point cloud visualization
 
 To launch the top LiDAR sensor, add the following to your launch file or simply use `sensor_init.launch.py`.
@@ -63,11 +54,6 @@ ros2 launch ouster_ros driver_launch.py
 
 The Livox HAP LiDAR ROS driver is provided with source code in `/src/hardware_drivers`
 
-### Network connection setup of network switch
-
-Power on the Front LiDAR sensor first on the PDS control panel. Connect the Ethernet cable of the LiDAR
-sensor to a network switch. Another Ethernet cable is used for the connection between the network switch
-and computer. The IP address of the front LiDAR is 192.168.1.100.
 
 ### Front LiDAR point cloud visualization
 
