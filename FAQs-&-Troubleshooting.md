@@ -35,6 +35,7 @@ can_stop.sh
   #!/bin/bash
   sudo ip link set can0 down
   ```
+5. If the car does not move forward after starting Drive by wire `dbw_joystick.py` check to see if parking brake is disengaged and you are in Forward gear(`LT+A`)
 
 ## Ouster Lidar (Top Lidar)
 
