@@ -1,3 +1,21 @@
+## ROS2 Build Tips
+
+Using symlink-install you can avoid rebuilding each time you make changes to a python file/ launch file. Always build with symlink-install
+```
+colcon build --symlink-install
+```
+
+To build specific packages only
+```
+colcon build --symlink-install --packages-select <pkg1> <pkg2>
+```
+
+To skip specific packages
+
+```
+colcon build --symlink-install --packages-skip <pkg1> </pkg1>
+```
+
 ## PACMod-Joystick
 1. If the joystick controller is not connected to the computer, it will show errors as below when you launch `dbw_joystick.launch.py`. Try reconnecting the joystick if you see this.
   
